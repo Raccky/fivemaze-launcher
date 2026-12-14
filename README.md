@@ -1,6 +1,6 @@
-# FIVEM AZE Launcher
+# FIVEMAZE Launcher
 
-FIVEM AZE serverinin rəsmi launcheri.
+FIVEMAZE serverinin rəsmi launcheri.
 
 **Yüklə:** [Releases](https://github.com/Raccky/fivemaze-launcher/releases/latest) → `FIVEMAZE-Launcher-Setup-x.y.z.exe`
 

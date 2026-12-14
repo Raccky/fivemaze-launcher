@@ -2,7 +2,7 @@
   "schema": 1,
   "updated": "2026-12-14",
   "server": {
-    "name": "FIVEM AZE",
+    "name": "FIVEMAZE",
     "mode": "FREEROAM",
     "slogan": "Azərbaycanın ilk və ən böyük Freeroam serveri",
     "description": "Real Bakı xəritəsi, Azərbaycan maşınları, Azərbaycan nömrələri və hər həftə yeni eventlər. 2023-cü ildən bəri sizinləyik!",
@@ -800,7 +800,7 @@
     {
       "key": "F1",
       "title": "Menyu",
-      "text": "FIVEM AZE əsas menyusu"
+      "text": "FIVEMAZE əsas menyusu"
     },
     {
       "key": "M",
@@ -1075,7 +1075,7 @@
       "body": "Özəl maşınlar, VIP/MVP paketləri və rütbələrdə 30% endirim — 5 yanvara qədər. Launcherdəki Mağaza bölməsindən bax."
     },
     {
-      "title": "FIVEM AZE Launcher çıxdı",
+      "title": "FIVEMAZE Launcher çıxdı",
       "date": "2026-12-14",
       "tag": "Yenilik",
       "image": "img/shots/chill.jpg",
@@ -1083,7 +1083,7 @@
     }
   ],
   "video": {
-    "title": "FIVEM AZE — Bakı gecələri",
+    "title": "FIVEMAZE — Bakı gecələri",
     "label": "Videoya bax",
     "channel": "https://www.youtube.com/@fivemaze"
   },
