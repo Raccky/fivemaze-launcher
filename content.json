@@ -1080,5 +1080,69 @@
       "image": "img/shots/chill.jpg",
       "body": "Serverə bir kliklə qoşul, Discord ilə daxil ol, mağazaya, qaydalara və komandaya bir yerdən bax."
     }
-  ]
+  ],
+  "lobbies": {
+    "recommended": "chill",
+    "gift": {
+      "label": "Endirim",
+      "text": "VIP / MVP −30%",
+      "page": "shop"
+    },
+    "list": [
+      {
+        "id": "chill",
+        "name": "Chill Lobby",
+        "image": "img/shots/chill.jpg",
+        "badge": "God mode",
+        "badgeColor": "#2f9e6a",
+        "desc": "Sərbəst sürüş, drift və eventlər üçün sakit lobby. Silahlar bağlıdır."
+      },
+      {
+        "id": "pvp",
+        "name": "PVP Lobby",
+        "image": "img/shots/pvp.jpg",
+        "badge": "PvP",
+        "badgeColor": "#d6304d",
+        "desc": "Silah, atışma və döyüş tam sərbəstdir."
+      },
+      {
+        "id": "rp",
+        "name": "RolePlay Lobby",
+        "image": "img/shots/rp.jpg",
+        "badge": "RP",
+        "badgeColor": "#7b45c4",
+        "desc": "Ciddi rol aparmaq üçün. Personajından çıxma."
+      },
+      {
+        "id": "nonpc",
+        "name": "NO NPCs Lobby",
+        "image": "img/shots/nonpc.jpg",
+        "badge": "NPC yoxdur",
+        "badgeColor": "#3b6fd1",
+        "desc": "Botsuz və trafiksiz boş şəhər."
+      },
+      {
+        "id": "cafe",
+        "name": "Internet Cafe Lobby",
+        "image": "img/shots/cafe.jpg",
+        "badge": "Mini oyunlar",
+        "badgeColor": "#c27a1d",
+        "desc": "Arcade və mini oyunlar."
+      },
+      {
+        "id": "ozel",
+        "name": "Özəl Lobby",
+        "image": "img/shots/ozel.jpg",
+        "badge": "VIP / MVP",
+        "badgeColor": "#b8892a",
+        "desc": "Öz parollu lobbyni yarat."
+      }
+    ],
+    "note": "Lobbini oyuna girəndə açılan menyudan seçirsən."
+  },
+  "video": {
+    "title": "FIVEM AZE — Bakı gecələri",
+    "label": "Videoya bax",
+    "channel": "https://www.youtube.com/@fivemaze"
+  }
 }
