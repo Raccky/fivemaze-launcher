@@ -1,0 +1,1084 @@
+{
+  "schema": 1,
+  "updated": "2026-12-14",
+  "server": {
+    "name": "FIVEM AZE",
+    "mode": "FREEROAM",
+    "slogan": "Azərbaycanın ilk və ən böyük Freeroam serveri",
+    "description": "Real Bakı xəritəsi, Azərbaycan maşınları, Azərbaycan nömrələri və hər həftə yeni eventlər. 2023-cü ildən bəri sizinləyik!",
+    "since": "2023",
+    "fallbackMaxPlayers": 128,
+    "winter": true,
+    "features": [
+      {
+        "icon": "map",
+        "title": "Real Bakı xəritəsi",
+        "text": "Bakının küçələri, binaları və yolları"
+      },
+      {
+        "icon": "car",
+        "title": "Azərbaycan maşınları",
+        "text": "Yüzlərlə custom avtomobil"
+      },
+      {
+        "icon": "plate",
+        "title": "AZ nömrələr",
+        "text": "Dəyişən Azərbaycan nömrə nişanları"
+      },
+      {
+        "icon": "trophy",
+        "title": "Həftəlik eventlər",
+        "text": "Yarış, drift və mükafatlar"
+      },
+      {
+        "icon": "drift",
+        "title": "Drift & Stance",
+        "text": "vStancer, handling və nitro"
+      },
+      {
+        "icon": "shield",
+        "title": "24/7 Dəstək",
+        "text": "Aktiv heyət hər zaman yanınızda"
+      }
+    ],
+    "socials": [
+      {
+        "name": "Discord",
+        "icon": "discord",
+        "url": "https://discord.gg/fivemaze"
+      },
+      {
+        "name": "TikTok",
+        "icon": "tiktok",
+        "url": "https://www.tiktok.com/@fivemaze"
+      },
+      {
+        "name": "YouTube",
+        "icon": "youtube",
+        "url": "https://www.youtube.com/@fivemaze"
+      },
+      {
+        "name": "Vebsayt",
+        "icon": "web",
+        "url": "https://fivemaze.az"
+      }
+    ]
+  },
+  "discord": {
+    "guildId": "1097531691356131409",
+    "invite": "fivemaze",
+    "clientId": "",
+    "roles": [
+      {
+        "id": "",
+        "name": "MVP",
+        "color": "#b07cff"
+      },
+      {
+        "id": "",
+        "name": "VIP",
+        "color": "#f2c14e"
+      },
+      {
+        "id": "",
+        "name": "YPX",
+        "color": "#3aa0ff"
+      },
+      {
+        "id": "",
+        "name": "Müştəri",
+        "color": "#38d39f"
+      }
+    ]
+  },
+  "shop": {
+    "ticketUrl": "https://discord.com/channels/1097531691356131409",
+    "currency": "AZN",
+    "categories": [
+      {
+        "id": "status",
+        "label": "Statuslar"
+      },
+      {
+        "id": "clan",
+        "label": "Klanlar"
+      },
+      {
+        "id": "cars",
+        "label": "Özəl maşınlar"
+      },
+      {
+        "id": "rent",
+        "label": "İcarə"
+      },
+      {
+        "id": "service",
+        "label": "Xidmətlər"
+      },
+      {
+        "id": "other",
+        "label": "Digər"
+      }
+    ],
+    "items": [
+      {
+        "id": "vip",
+        "note": "Teleport düzgün istifadə edilməzsə status geri alınır.",
+        "tag": "Status",
+        "category": "status",
+        "plans": [
+          {
+            "label": "1 ay",
+            "price": 7
+          },
+          {
+            "label": "3 ay",
+            "price": 18
+          },
+          {
+            "label": "6 ay",
+            "price": 40
+          },
+          {
+            "label": "1 il",
+            "price": 70
+          }
+        ],
+        "color": "#f2c14e",
+        "desc": "Serverdə əlavə imkanlar və VIP-ə özəl modlu maşınlar.",
+        "name": "VIP",
+        "perks": [
+          "Discord-da @ᴬᶻᵉ VIP rolu",
+          "Oyun çatında nickname-in qarşısında VIP prefiksi",
+          "Digər oyunçulara teleport ola bilmə imkanı",
+          "VIP-ə özəl yüksək keyfiyyətli modlu maşınlar",
+          "Yeni Miqalka scriptini işlətmək icazəsi",
+          "2 və daha çox maşını spawn edə bilmə",
+          "Maşının daxilində olmadan spawn edə bilmə",
+          "Heyvan pedləri spawn etmə",
+          "Prop Menyudan istifadə",
+          "Oyunçulara şəxsi mesaj göndərmək",
+          "Özəl lobby yaratmaq"
+        ]
+      },
+      {
+        "id": "mvp",
+        "name": "MVP",
+        "desc": "Serverin ən yüksək status paketi — VIP-in bütün üstünlükləri və daha çoxu.",
+        "tag": "Ən yüksək status",
+        "perks": [
+          "Discord-da @ᴬᶻᵉ MVP rolu",
+          "VIP paketinin bütün üstünlükləri",
+          "Oyun çatında xüsusi nickname rəngi və prefiks",
+          "Baş üstündəki nickname-də xüsusi rəng və başlıq",
+          "XP qazancı 1.5x",
+          "Parollu lobbylərə parolsuz giriş",
+          "Menyuda \"Şəxsi\" tabı — çat və nametag rolunu seç"
+        ],
+        "category": "status",
+        "color": "#b07cff",
+        "plans": [
+          {
+            "label": "1 ay",
+            "price": 13
+          },
+          {
+            "label": "3 ay",
+            "price": 33
+          },
+          {
+            "label": "6 ay",
+            "price": 70
+          },
+          {
+            "label": "Ömürlük",
+            "price": 115
+          }
+        ]
+      },
+      {
+        "id": "clan",
+        "note": "Ticket-də tagı (2–5 hərf/rəqəm), klanın adını və rəngini yaz.",
+        "tag": "Klan · 10 nəfər",
+        "category": "clan",
+        "plans": [
+          {
+            "label": "1 ay",
+            "price": 10
+          },
+          {
+            "label": "3 ay",
+            "price": 25
+          },
+          {
+            "label": "6 ay",
+            "price": 45
+          },
+          {
+            "label": "Ömürlük",
+            "price": 80
+          }
+        ],
+        "color": "#ff375f",
+        "desc": "Öz klanını qur — tagın hər kəsin başının üstündə və çatda görünür.",
+        "name": "Klan",
+        "perks": [
+          "Öz tagın: [TAG] adının qarşısında — nametag-da və çatda",
+          "Tag rəngini sən seçirsən",
+          "10 nəfərlik yer (lider daxil), əlavə slot almaq olar",
+          "F1 → Klan: dəvət et, üzvü çıxar, idarə et",
+          "2 köməkçi lider təyin et — onlar da dəvət edə bilir",
+          "Müddət bitəndə üzvlər silinmir — uzadanda hər şey qayıdır"
+        ]
+      },
+      {
+        "id": "clanslots",
+        "name": "Əlavə slot",
+        "desc": "Klanına daha çox üzv yığmaq üçün yer əlavə et.",
+        "tag": "Klan",
+        "perks": [
+          "Slotlar klan aktiv olduğu müddətdə qalır",
+          "Bir klan ən çox 50 nəfər ola bilər"
+        ],
+        "category": "clan",
+        "color": "#ff9f0a",
+        "plans": [
+          {
+            "label": "+5 slot",
+            "price": 4
+          },
+          {
+            "label": "+10 slot",
+            "price": 7
+          },
+          {
+            "label": "+20 slot",
+            "price": 12
+          }
+        ]
+      },
+      {
+        "id": "clangradient",
+        "desc": "Klan tagın iki rəngli, axan gradientlə görünür — nametag-da və çatda.",
+        "tag": "Klan",
+        "price": 4,
+        "category": "clan",
+        "color": "#bf5af2",
+        "name": "Gradient tag"
+      },
+      {
+        "id": "clanrename",
+        "desc": "Klanının tagını və ya adını dəyiş. Üzvlər yerində qalır.",
+        "tag": "Klan",
+        "price": 3,
+        "category": "clan",
+        "color": "#64d2ff",
+        "name": "Tag dəyişmə"
+      },
+      {
+        "id": "lada2107",
+        "desc": "Xüsusi yığılmış Lada 2107 — həmişəlik sənin.",
+        "tag": "Lada",
+        "category": "cars",
+        "price": 15,
+        "name": "Lada 2107 Special"
+      },
+      {
+        "id": "niva",
+        "desc": "Xüsusi yığılmış Lada Niva Urban — həmişəlik sənin.",
+        "tag": "Lada",
+        "category": "cars",
+        "price": 20,
+        "name": "Lada Niva Urban Special"
+      },
+      {
+        "id": "competition",
+        "desc": "İki xüsusi yığılmış sedan bir paketdə.",
+        "tag": "Paket",
+        "includes": [
+          "Mercedes CLS 63 Axmed",
+          "BMW M5 Asco"
+        ],
+        "category": "cars",
+        "price": 13,
+        "name": "Competition Pack"
+      },
+      {
+        "id": "ypx",
+        "desc": "Dörd YPX maşını bir paketdə.",
+        "tag": "Paket",
+        "includes": [
+          "Mercedes W223 YPX",
+          "BMW G30 YPX",
+          "BMW G60 YPX",
+          "KIA Sorento YPX"
+        ],
+        "category": "cars",
+        "price": 49,
+        "name": "YPX Pack"
+      },
+      {
+        "id": "rent_lada2107",
+        "desc": "Həmişəlik almadan əvvəl icarəyə götür və yoxla.",
+        "tag": "İcarə",
+        "category": "rent",
+        "name": "Lada 2107 Special",
+        "plans": [
+          {
+            "label": "1 gün",
+            "price": 2
+          },
+          {
+            "label": "3 gün",
+            "price": 4
+          },
+          {
+            "label": "7 gün",
+            "price": 6
+          }
+        ]
+      },
+      {
+        "id": "rent_niva",
+        "desc": "Həmişəlik almadan əvvəl icarəyə götür və yoxla.",
+        "tag": "İcarə",
+        "category": "rent",
+        "name": "Lada Niva Urban Special",
+        "plans": [
+          {
+            "label": "1 gün",
+            "price": 3
+          },
+          {
+            "label": "3 gün",
+            "price": 6
+          },
+          {
+            "label": "7 gün",
+            "price": 8
+          }
+        ]
+      },
+      {
+        "id": "rent_competition",
+        "desc": "Həmişəlik almadan əvvəl icarəyə götür və yoxla.",
+        "tag": "İcarə",
+        "includes": [
+          "Mercedes CLS 63 Axmed",
+          "BMW M5 Asco"
+        ],
+        "category": "rent",
+        "name": "Competition Pack",
+        "plans": [
+          {
+            "label": "1 gün",
+            "price": 3
+          },
+          {
+            "label": "3 gün",
+            "price": 6
+          },
+          {
+            "label": "7 gün",
+            "price": 8
+          }
+        ]
+      },
+      {
+        "id": "rent_ypx",
+        "desc": "Həmişəlik almadan əvvəl icarəyə götür və yoxla.",
+        "tag": "İcarə",
+        "includes": [
+          "Mercedes W223 YPX",
+          "BMW G30 YPX",
+          "BMW G60 YPX",
+          "KIA Sorento YPX"
+        ],
+        "category": "rent",
+        "name": "YPX Pack",
+        "plans": [
+          {
+            "label": "1 gün",
+            "price": 5
+          },
+          {
+            "label": "3 gün",
+            "price": 10
+          },
+          {
+            "label": "7 gün",
+            "price": 15
+          }
+        ]
+      },
+      {
+        "id": "mlo",
+        "note": "Əlavə edildikdən sonra dəyişdirilmir və geri qaytarılmır (bug / FPS problemi istisna). Ban olunsan ləğv edilir.",
+        "desc": "Serverə öz villanı, mexanikini, klubunu və s. əlavə etdir. Xəritədə ad, blip və rəngi sən seçirsən.",
+        "tag": "Xəritə",
+        "name": "Ymap / MLO sifarişi",
+        "category": "service",
+        "perks": [
+          "Obyekt tam olaraq sənin adına olur",
+          "Bütün oyunçular içəri girə bilər",
+          "Linki ticket-ə at — tapa bilməsən biz təklif edirik"
+        ],
+        "plans": [
+          {
+            "label": "3 ay",
+            "price": 35
+          },
+          {
+            "label": "3 ay (VIP)",
+            "price": 30
+          }
+        ]
+      },
+      {
+        "id": "customcar",
+        "note": "Hər bir maşın üçün ayrıca qiymət.",
+        "desc": "İstədiyin xüsusi avtomobili serverə əlavə etdir.",
+        "tag": "Maşın",
+        "category": "service",
+        "price": 20,
+        "name": "Öz maşınını əlavə etdir"
+      },
+      {
+        "id": "customplate",
+        "desc": "Maşının üçün özəl nömrə nişanı.",
+        "tag": "Nömrə",
+        "category": "service",
+        "price": 4.99,
+        "name": "Özəl avtomobil nömrəsi"
+      },
+      {
+        "id": "gta5key",
+        "noSale": true,
+        "desc": "GTA V-nin orijinal, rəsmi açarı. Alandan sonra Discord-da @ᴬᶻᵉ Müştəri rolu verilir.",
+        "tag": "Oyun",
+        "price": 28,
+        "category": "other",
+        "perks": [
+          "Sifarişdən dərhal sonra rəsmi key",
+          "Quraşdırma bitənə qədər ticket ilə dəstək"
+        ],
+        "name": "GTA V CD Key"
+      },
+      {
+        "id": "nve",
+        "note": "Crack istifadə etmə — virus və FiveM ban riski yüksəkdir.",
+        "desc": "Tam rəsmi NVE qrafik modu. SP, FiveM, RageMP və Alt:V üçün.",
+        "tag": "Qrafik",
+        "category": "other",
+        "price": 12,
+        "name": "NVE 2026 Original"
+      }
+    ],
+    "enabled": true,
+    "featured": {
+      "id": "mvp",
+      "plan": 4
+    },
+    "payNote": "Ödəniş kartdan karta edilir. Almaq üçün Discord-da Ticket Dəstək aç.",
+    "popular": [
+      "clan",
+      "ypx",
+      "mlo",
+      "customplate"
+    ],
+    "sale": {
+      "enabled": true,
+      "label": "YENİ İL ENDİRİMİ",
+      "startDate": "2026-12-01 00:00",
+      "utcOffset": 4,
+      "endDate": "2027-01-06 00:00",
+      "percent": 30
+    }
+  },
+  "rules": {
+    "info": [
+      "Qaydalar vaxtaşırı yenilənə bilər. Yenilikləri izləmək və onlara riayət etmək serverə daxil olan şəxsin məsuliyyətidir.",
+      "Serverimizə daxil olan hər kəs bu qaydaları qəbul etmiş sayılır.",
+      "Server daxilindəki hər əməliyyat adminlər tərəfindən izlənir. Qaydaları pozub serverdən çıxsanız belə, bu sizi cəzadan qurtaracağı anlamına gəlmir. Gün sonunda səlahiyyətlilər bütün logları yoxlayır və lazımi tədbirləri tətbiq edir."
+    ],
+    "link": "https://docs.fivemaze.az/kurallar/melumat",
+    "categories": [
+      {
+        "title": "1.0 - Cheat / Suistimal",
+        "rules": [
+          {
+            "num": "1.1",
+            "title": "Hile (Cheat) İstifadəsi",
+            "text": "Serverdə hər hansı bir proqram, skript, modifikasiya və ya oyunda üstünlük təmin edən üçüncü tərəf alətlərindən istifadə qəti qadağandır. Yoxlamalar nəticəsində hile istifadəsi aşkar edilərsə, istifadəçi dərhal və xəbərdarlıq edilmədən serverdən çıxarılır.",
+            "punish": [
+              "Müddətsiz (Daimi ban)"
+            ]
+          },
+          {
+            "num": "1.2",
+            "title": "Bug Suistimalı",
+            "text": "Bug suistimalı aşkar edilərsə, həmin istifadəçi serverdən uzaqlaşdırılır. Oyunda mövcud olan hər hansı bir xəta, boşluq və ya sistem zəifliyindən qəsdən istifadə edərək üstünlük əldə etmək qəti qadağandır. Bug aşkar edildikdə bunu rəhbərliyə bildirmək oyunçunun məsuliyyətidir. Bildirmədən istifadə edilməsi qayda pozuntusu sayılır. Pozuntu aşkar edilərsə, oyunçu xəbərdarlıq edilmədən cəzalandırıla bilər.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1 gündən 30 günə qədər uzaqlaşdırma",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          },
+          {
+            "num": "1.3",
+            "title": "Aktivlik Suistimalı (AFK / Farm)",
+            "text": "Serverdə AFK qalaraq və ya avtomatik üsullarla sistemlərdən qazanc əldə etməyə çalışmaq qadağandır. Bu cür hallar aşkar edilərsə, əldə edilən bütün qazanclar silinir və istifadəçi cəzalandırılır.",
+            "punish": [
+              "Xəbərdarlıq",
+              "3–15 gün uzaqlaşdırma",
+              "Təkrarı halında müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2.0 - Söyüş / Təhqir",
+        "warning": "Söyüş söyüb serverdən ayrılanlar daha uzun müddətli və ya ağırlaşdırılmış uzaqlaşdırma cəzaları ala bilərlər!",
+        "rules": [
+          {
+            "num": "2.1",
+            "title": "Dini və Milli Dəyərlərə Təhqir",
+            "text": "Hər hansı bir dinə, millətə, ırqa, bayrağa və ya milli-mənəvi dəyərlərə qarşı edilən söyüş, aşağılayıcı ifadə və ya hörmətsizlik qəti qadağandır. Bu cür davranışlar serverdəki ən ağır qayda pozuntularından biri sayılır və heç bir şəkildə tolerant yanaşılmaz. Pozuntu aşkar edildikdə istifadəçi dərhal və xəbərdarlıq edilmədən serverdən uzaqlaşdırılır.",
+            "punish": [
+              "Müddətsiz (Daimi ban)"
+            ]
+          },
+          {
+            "num": "2.2",
+            "title": "Ailəyə Təhqir",
+            "text": "Hər hansı bir oyunçuya və ya üçüncü şəxslərə qarşı ailə üzvlərini hədəf alan söyüş, aşağılayıcı və ya təhqiredici ifadələr işlətmək qəti qadağandır. Bu cür davranışlar serverin etik qaydalarının ciddi pozuntusu kimi qəbul edilir. Pozuntu aşkar edildikdə rəhbərlik vəziyyətin ciddilik dərəcəsinə görə aşağıdakı cəzalardan birini tətbiq edə bilər.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1 gündən 30 günə qədər uzaqlaşdırma",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          },
+          {
+            "num": "2.3",
+            "title": "Ümumi Söyüş",
+            "text": "Digər oyunçuları narahat edəcək dərəcədə söyüş və təhqir içərən ifadələr işlətmək qadağandır. Pozuntu aşkar edilərsə, vəziyyətə uyğun cəza tətbiq edilir.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1–14 gün uzaqlaşdırma",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          },
+          {
+            "num": "2.4",
+            "title": "Təhqir",
+            "text": "Təhqir edən oyunçuya ilk mərhələdə xəbərdarlıq verilir. Xəbərdarlıqdan sonra bu davranış davam edərsə, oyunçuya \"Ümumi Söyüş\" qaydası əsas alınaraq cəza tətbiq edilir.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1–14 gün uzaqlaşdırma",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          },
+          {
+            "num": "2.5",
+            "title": "Server Rəhbərliyinə və Serverə Qarşı Söyüş / Təhqir / İftira",
+            "text": "Serverə və ya rəhbərlik komandası üzvlərinə (adminlərə) qarşı edilən söyüş, təhqir və ya iftira qəti qadağandır və bağışlanmaz. Pozuntu aşkar edildikdə oyunçu dərhal serverdən uzaqlaşdırılır.",
+            "punish": [
+              "Müddətsiz (Daimi ban)"
+            ]
+          },
+          {
+            "num": "2.6",
+            "title": "Uyğunsuz İstifadəçi Adı",
+            "text": "İstifadəçi adında söyüş, təhqir, irqçilik, reklam və ya qaydalara zidd məzmun olması qadağandır. Bu qayda həm Discord, həm də FiveM üçün keçərlidir. Pozuntu aşkar edilərsə aşağıdakı cəzalardan biri tətbiq edilir.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1–10 gün uzaqlaşdırma",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3.0 - Uyğunsuz Davranış / Məzmun",
+        "rules": [
+          {
+            "num": "3.1",
+            "title": "Terrorizm",
+            "text": "Terror təşkilatları ilə bağlı hər hansı bir təbliğat, mesaj, davranış, səs və ya material paylaşımı qəti qadağandır. Pozuntu aşkar edilərsə oyunçu dərhal serverdən uzaqlaşdırılır.",
+            "punish": [
+              "Müddətsiz (Daimi ban)"
+            ]
+          },
+          {
+            "num": "3.2",
+            "title": "Mübahisəyə Yol Aça Biləcək Məzmun",
+            "text": "Server daxilində mübahisə yaradacaq söhbətlər və məzmunlar (məsələn: siyasət və uzun sürən şəxsi münaqişələr) qadağandır. Pozuntu aşkar edilərsə aşağıdakı cəzalardan biri tətbiq edilir.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1–10 gün uzaqlaşdırma",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          },
+          {
+            "num": "3.3",
+            "title": "Spam və Flood",
+            "text": "Davamlı təkrarlanan mesajlar göndərmək və ya söhbəti spam ilə doldurmaq qadağandır. Pozuntu aşkar edilərsə aşağıdakı cəzalardan biri tətbiq edilir.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1–7 gün uzaqlaşdırma",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          },
+          {
+            "num": "3.4",
+            "title": "Reklam",
+            "text": "Server daxilində reklam etmək qəti qadağandır. Buna digər FiveM serverləri, Discord dəvət linkləri (serverimizə aid olanlar istisna), veb saytlar və sosyal media hesabları daxildir. Pozuntu halında əvvəlcə xəbərdarlıq verilir. Davranışın davam etməsi halında oyunçu serverdən uzaqlaşdırılır.",
+            "punish": [
+              "Xəbərdarlıq",
+              "Müddətsiz (Daimi ban)"
+            ]
+          },
+          {
+            "num": "3.5",
+            "title": "Şəxsi Məlumatların Paylaşılması",
+            "text": "Başqa bir şəxsin icazəsi olmadan ona aid şəxsi məlumatların (şəxsiyyət məlumatları, foto və s.) paylaşılması qəti qadağandır. Pozuntu halında ilk mərhələdə xəbərdarlıq verilir. Davranışın davam etməsi halında oyunçu serverdən uzaqlaşdırılır. Zəruri hallarda məlumatlar qanunlara uyğun şəkildə müvafiq rəsmi qurumlarla paylaşıla bilər.",
+            "punish": [
+              "Müddətsiz (Daimi ban)"
+            ]
+          },
+          {
+            "num": "3.6",
+            "title": "İrqçilik",
+            "text": "İrqçilik, etnik mənşəyə görə təhqir və ya hər hansı bir şəkildə ayrı-seçkilik etmək qadağandır. Pozuntu aşkar edilərsə aşağıdakı cəzalardan biri tətbiq edilir.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1–10 gün uzaqlaşdırma",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          },
+          {
+            "num": "3.7",
+            "title": "Erotik Məzmun və Davranışlar",
+            "text": "Cinsi məzmunlu mesajlar, təkliflər və ya ERP (Erotik Roleplay) ilə bağlı davranışlar qadağandır. Bu cür şikayətlər təsdiqləndikdə aşağıdakı cəzalardan biri tətbiq edilir.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1–14 gün uzaqlaşdırma",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4.0 - Oyun Daxili Qaydalar",
+        "rules": [
+          {
+            "num": "4.1",
+            "title": "Digər Oyunçuları Narahat Etmək",
+            "text": "Digər oyunçuları qəsdən narahat etmək və ya troll davranışlar göstərmək qadağandır. Pozuntu aşkar edilərsə aşağıdakı cəzalardan biri tətbiq edilir.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1–21 gün uzaqlaşdırma",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          },
+          {
+            "num": "4.2",
+            "title": "VDM və RDM (4.1 Qaydaları Əsas Alınaraq)",
+            "text": "Bəzi hallarda problemi dərhal uzaqlaşdırma ilə həll etmək mümkün olmaya bilər və lobi dəyişdirməyiniz tövsiyə edilir. Lobi dəyişdirmək istəmirsinizsə və oyunçu haqqında əməliyyat aparılmasını tələb edirsinizsə, aşağıdakılardan ən azı birini təqdim etməyiniz məcburidir:",
+            "list": [
+              "İstifadəçi adlarının aydın göründüyü video sübutu",
+              "Eyni şəxs haqqında birdən çox oyunçunun şikayəti"
+            ],
+            "after": "Bu şərtlərdən hər hansı biri yerinə yetirildiyi təqdirdə müvafiq əməliyyatlar başladılacaq.",
+            "note": {
+              "title": "VDM və RDM Problemini Necə Həll Edəcəksiniz?",
+              "text": "Bu cür problemlərin qarşısını almaq üçün lobi sistemi və passiv mod əlavə etdik; lakin oyunçularımız çox vaxt bu sistemlərdən istifadə etmədən birbaşa dəstək tələbi (ticket) açaraq müdaxilə etməyimizi istəyirlər. Unutmayın: Server tərəfindən təqdim edilən qoruma sistemlərindən (passiv mod və s.) istifadə etmək prioritetiniz olmalıdır. Bu sistemlərdən istifadə etmədiyiniz hallarda baş verən hadisələrdə rəhbərlik müdaxiləsi məhdud ola bilər."
+            }
+          },
+          {
+            "num": "4.3",
+            "title": "Troll",
+            "text": "Oyun daxilində keçirilən tədbirlərin gedişatını pozmaq və ya troll davranışlar göstərmək qəti qadağandır. Pozuntu aşkar edilərsə aşağıdakı cəzalardan biri tətbiq edilir.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1–7 gün uzaqlaşdırma"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5.0 - Server",
+        "rules": [
+          {
+            "num": "5.1",
+            "title": "Server Kopyalanması",
+            "text": "Serverimizə aid hər hansı bir sistemin və ya məzmunun kopyalanması qəti qadağandır. Buna Discord kanalları və rolları, FiveM skriptləri, paketlər, qurulumlar, dizayn elementləri, sayt görünüşü və serverə aid bütün digər materiallar daxildir. Kopyalama, təqlid etmə və ya icazəsiz istifadə halları aşkar edilərsə, istifadəçi dərhal və xəbərdarlıq edilmədən serverdən uzaqlaşdırılır.",
+            "punish": [
+              "Müddətsiz (Daimi ban)"
+            ]
+          },
+          {
+            "num": "5.2",
+            "title": "Serverin Nüfuzuna Zərər Verəcək Davranış",
+            "text": "Server haqqında oyunçuları uzaqlaşdırmağa yönəlik çağırışlar etmək, icmanı parçalamağa çalışmaq və ya qəsdən neqativ mühit yaratmaq qadağandır. Pozuntu aşkar edilərsə istifadəçi dərhal cəzalandırılır.",
+            "punish": [
+              "7–30 gün uzaqlaşdırma",
+              "Təkrarı halında müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6.0 - Discord Ticket",
+        "rules": [
+          {
+            "num": "6.1",
+            "title": "Ticket (Dəstək Tələbi)",
+            "text": "Server dəstək sistemini sui-istifadə etmək qəti qadağandır. Eyni mövzu ilə bağlı dəfələrlə tiket açmaq, lazımsız və ya boş müraciətlərlə rəhbərliyin vaxtını almaq, cavab verilməsinə baxmayaraq yeni tiketlər yaratmaq qayda pozuntusu sayılır. Bu cür hallar aşkar edilərsə istifadəçiyə qarşı mərhələli şəkildə əməliyyat aparılır.",
+            "punish": [
+              "Xəbərdarlıq",
+              "7 gün timeout",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          },
+          {
+            "num": "6.2",
+            "title": "Saxta Sübut",
+            "text": "Server üzvlərinə qarşı yalan məlumat yaymaq, böhtan atmaq və ya qəsdən ləkələmə məqsədli şikayətlər etmək qəti qadağandır. Hər hansı bir şəxs haqqında əsassız ittihamlar, saxta sübutlar təqdim etmək və ya nüfuzunu zədələməyə yönəlik davranışlar ağır qayda pozuntusu sayılır. Pozuntu aşkar edilərsə istifadəçi dərhal və xəbərdarlıq edilmədən serverdən uzaqlaşdırılır.",
+            "punish": [
+              "Müddətsiz (Daimi ban)"
+            ]
+          },
+          {
+            "num": "6.3",
+            "title": "Cəzaya Etiraz Etmək",
+            "text": "Verilən cəzalara oyun daxilində reaksiya göstərmək, mübahisə yaratmaq və ya qərarı ləğv etdirməyə çalışmaq qadağandır. Şikayət və etirazlar yalnız rəsmi kanal olan tiket (dəstək tələbi) vasitəsilə edilə bilər.",
+            "after": "Pozuntu aşkar edilərsə mövcud cəzaya əlavə sanksiya tətbiq edilir."
+          },
+          {
+            "num": "6.4",
+            "title": "Serverə Zərər Vermək",
+            "text": "Server və ya rəhbərlik haqqında yalan məlumat yaymaq, nüfuza zərər verəcək kampaniyalar aparmaq ağır qayda pozuntusudur. Aşkar edilərsə istifadəçi dərhal uzaqlaşdırılır.",
+            "punish": [
+              "Müddətsiz (Daimi ban)"
+            ]
+          },
+          {
+            "num": "6.5",
+            "title": "Əsassız Report",
+            "text": "Əsassız report vermək, zarafat məqsədilə admin çağırmaq və ya dəstək sistemini sui-istifadə etmək qadağandır. Pozuntu halında istifadəçi cəzalandırılır.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1–7 gün uzaqlaşdırma"
+            ]
+          },
+          {
+            "num": "6.6",
+            "title": "Adminləri DM Vasitəsilə Narahat Etmək",
+            "text": "Rəhbərlik komandası üzvlərinə şəxsi mesaj (DM) vasitəsilə israrla yazmaq, təzyiq göstərmək və ya cavab tələb etmək qadağandır. Bütün müraciətlər yalnız rəsmi tiket (dəstək tələbi) sistemi vasitəsilə edilməlidir. Pozuntu aşkar edilərsə istifadəçi cəzalandırılır.",
+            "punish": [
+              "Xəbərdarlıq",
+              "1–7 gün timeout (susturma)",
+              "Müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          },
+          {
+            "num": "6.7",
+            "title": "Discord Qaydalarından Yayınmaq",
+            "text": "Verilən cəzalardan yayınmağa çalışmaq, mute və ya digər məhdudiyyətləri dolayı yollarla aşmaq qadağandır. Buna alternativ (yan) hesabdan yazmaq, fərqli kanallardan davam etmək və bənzər davranışlar daxildir. Pozuntu aşkar edilərsə istifadəçi dərhal cəzalandırılır.",
+            "punish": [
+              "7–30 gün uzaqlaşdırma",
+              "Təkrarı halında müddətsiz uzaqlaşdırma (Daimi ban)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keybinds": [
+    {
+      "key": "F1",
+      "title": "Menyu",
+      "text": "FIVEM AZE əsas menyusu"
+    },
+    {
+      "key": "M",
+      "title": "vMenu",
+      "text": "Maşın spawn və xarakter menyusu"
+    },
+    {
+      "key": "F3",
+      "title": "vStancer",
+      "text": "Təkər bucaqlarının tənzimlənməsi"
+    },
+    {
+      "key": "I",
+      "title": "Telefon",
+      "text": "Telefonu açır"
+    },
+    {
+      "key": "F4",
+      "title": "Emote Menu",
+      "text": "Animasiya menyusunu açır"
+    },
+    {
+      "key": "F5",
+      "title": "Miqalka Menu",
+      "text": "Yalnız DYP qarajında açılır"
+    },
+    {
+      "key": "F7",
+      "title": "Handling",
+      "text": "Avtomobilin texniki göstəriciləri"
+    },
+    {
+      "key": "F9",
+      "title": "Engine Sound",
+      "text": "Mühərrik səsini dəyişmək"
+    },
+    {
+      "key": "F10",
+      "title": "Control Panel",
+      "text": "Avtomobil idarəetmə paneli"
+    },
+    {
+      "key": "ALT",
+      "title": "Nitro",
+      "text": "Sürət artırıcı"
+    },
+    {
+      "key": "E",
+      "title": "Revive",
+      "text": "Öldükdə yenidən canlanma"
+    },
+    {
+      "key": "U",
+      "title": "Radio",
+      "text": "Ratsiyanı aktivləşdirir"
+    },
+    {
+      "key": "O",
+      "title": "Speedometer",
+      "text": "Sürət göstəricisi"
+    },
+    {
+      "key": "P",
+      "title": "Xəritə",
+      "text": "Xəritəni açır"
+    },
+    {
+      "key": "T",
+      "title": "Chat",
+      "text": "Çatı açır"
+    },
+    {
+      "key": "L",
+      "title": "Chat Toggle",
+      "text": "Çatı gizlədir / açır"
+    },
+    {
+      "key": "B",
+      "title": "Point",
+      "text": "Barmaqla işarət etmək"
+    },
+    {
+      "key": "F11",
+      "title": "Kamera",
+      "text": "Kamera modları arası keçid"
+    },
+    {
+      "key": "ESC",
+      "title": "Pauza menyusu",
+      "text": "Xəritə, parametrlər, çıxış"
+    }
+  ],
+  "tips": [
+    "M ilə vMenu-nu açıb istədiyin maşını çıxar.",
+    "ALT düyməsi ilə nitro işlət — amma ehtiyatlı ol!",
+    "Hədiyyələr və eventlər üçün Discord-a qoşul: discord.gg/fivemaze",
+    "F4 ilə emote menyusunu aç və animasiyalardan istifadə et.",
+    "Miqalka menyusu (F5) yalnız VIP/MVP müştərilərinə açılır.",
+    "Həftəlik eventləri qaçırma — elanlar Discord-da!",
+    "Qaydaları oxu — bilməmək məsuliyyətdən azad etmir.",
+    "Problem var? Discord-da ticket aç, heyət kömək edəcək."
+  ],
+  "staff": {
+    "groups": {
+      "owner": {
+        "label": "Rəhbərlik",
+        "color": "#f5c451",
+        "icon": "crown"
+      },
+      "headmanagement": {
+        "label": "Head Management",
+        "color": "#e7a4f5",
+        "icon": "star"
+      },
+      "management": {
+        "label": "Management",
+        "color": "#e07a3c",
+        "icon": "star"
+      },
+      "headadmin": {
+        "label": "Head Administrator",
+        "color": "#e5485f",
+        "icon": "hammer"
+      },
+      "admin": {
+        "label": "Administrator",
+        "color": "#5b8cf0",
+        "icon": "hammer"
+      },
+      "headmod": {
+        "label": "Head Moderator",
+        "color": "#33af61",
+        "icon": "shield"
+      },
+      "seniormod": {
+        "label": "Senior Moderator",
+        "color": "#5bc67c",
+        "icon": "shield"
+      },
+      "juniormod": {
+        "label": "Junior Moderator",
+        "color": "#86d89c",
+        "icon": "shield"
+      },
+      "headstaff": {
+        "label": "Head Staff",
+        "color": "#e0aa00",
+        "icon": "users"
+      },
+      "seniorstaff": {
+        "label": "Senior Staff",
+        "color": "#e8c03a",
+        "icon": "users"
+      },
+      "juniorstaff": {
+        "label": "Junior Staff",
+        "color": "#f0d273",
+        "icon": "users"
+      },
+      "retiredowner": {
+        "label": "Retired Owner",
+        "color": "#e9e6dc",
+        "icon": "crown",
+        "retired": true
+      },
+      "retiredmanagement": {
+        "label": "Retired Management",
+        "color": "#e9e6dc",
+        "icon": "star",
+        "retired": true
+      },
+      "retiredadmin": {
+        "label": "Retired Administrator",
+        "color": "#e9e6dc",
+        "icon": "hammer",
+        "retired": true
+      }
+    },
+    "members": [
+      {
+        "name": "Ayxan",
+        "role": "Server Sahibi",
+        "tier": "owner",
+        "avatar": "img/staff/jab.jpg"
+      },
+      {
+        "name": "Jah",
+        "role": "Server Sahibi",
+        "tier": "owner",
+        "avatar": "img/staff/jahg.jpg"
+      },
+      {
+        "name": "Poken",
+        "role": "Retired Owner",
+        "tier": "retiredowner",
+        "avatar": "img/staff/poken1.jpg"
+      },
+      {
+        "name": "Fer1tx",
+        "role": "Head Management",
+        "tier": "headmanagement",
+        "avatar": "img/staff/farid.jpg"
+      },
+      {
+        "name": "Kerim",
+        "role": "Management",
+        "tier": "management",
+        "avatar": "img/staff/raisen.jpg"
+      },
+      {
+        "name": "Niko",
+        "role": "Management",
+        "tier": "management",
+        "avatar": "img/staff/raisen.jpg"
+      },
+      {
+        "name": "Azayew",
+        "role": "Head Administrator",
+        "tier": "headadmin",
+        "avatar": "img/staff/raisen.jpg"
+      },
+      {
+        "name": "Crazzy",
+        "role": "Head Administrator",
+        "tier": "headadmin",
+        "avatar": "img/staff/raisen.jpg"
+      },
+      {
+        "name": "Farid",
+        "role": "Administrator",
+        "tier": "admin",
+        "avatar": "img/staff/raisen.jpg"
+      },
+      {
+        "name": "Omar",
+        "role": "Senior Moderator",
+        "tier": "seniormod",
+        "avatar": "img/staff/raisen.jpg"
+      },
+      {
+        "name": "Ali",
+        "role": "Retired Management",
+        "tier": "retiredmanagement",
+        "avatar": "img/staff/ali.jpg"
+      },
+      {
+        "name": "Raisen",
+        "role": "Retired Management",
+        "tier": "retiredmanagement",
+        "avatar": "img/staff/raisen.jpg"
+      },
+      {
+        "name": "Zyn",
+        "role": "Retired Management",
+        "tier": "retiredmanagement",
+        "avatar": "img/staff/raisen.jpg"
+      },
+      {
+        "name": "Khaleed",
+        "role": "Retired Administrator",
+        "tier": "retiredadmin",
+        "avatar": "img/staff/raisen.jpg"
+      }
+    ]
+  },
+  "news": [
+    {
+      "title": "Yeni İl endirimi: -30%",
+      "date": "2026-12-01",
+      "tag": "Endirim",
+      "image": "img/shots/ozel.jpg",
+      "body": "Özəl maşınlar, VIP/MVP paketləri və rütbələrdə 30% endirim — 5 yanvara qədər. Launcherdəki Mağaza bölməsindən bax."
+    },
+    {
+      "title": "FIVEM AZE Launcher çıxdı",
+      "date": "2026-12-14",
+      "tag": "Yenilik",
+      "image": "img/shots/chill.jpg",
+      "body": "Serverə bir kliklə qoşul, Discord ilə daxil ol, mağazaya, qaydalara və komandaya bir yerdən bax."
+    }
+  ]
+}
