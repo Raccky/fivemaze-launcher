@@ -1088,7 +1088,7 @@
     "channel": "https://www.youtube.com/@fivemaze"
   },
   "account": {
-    "apiUrl": "https://fivemaze.az/launcher-api",
+    "apiUrl": "https://panel.fivemaze.az/launcher-api",
     "registerUrl": "https://fivemaze.az",
     "forgotUrl": "https://fivemaze.az"
   }
