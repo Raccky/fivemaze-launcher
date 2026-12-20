@@ -1091,5 +1091,13 @@
     "apiUrl": "https://panel.fivemaze.az/launcher-api",
     "registerUrl": "https://fivemaze.az",
     "forgotUrl": "https://fivemaze.az"
+  },
+  "installs": {
+    "dlss": {
+      "label": "DLSS 5 (FiveM Ready)",
+      "owned_required": false,
+      "url": "https://drive.usercontent.google.com/download?id=13bJiKP1sfXfOkU0WQ-WRZmBXP_O5VUX9&export=download&confirm=t",
+      "reshadeId": "00d4d1bf"
+    }
   }
 }
