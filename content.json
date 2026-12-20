@@ -2,7 +2,7 @@
   "schema": 1,
   "updated": "2026-12-14",
   "server": {
-    "name": "FIVEMAZE",
+    "name": "FivemAze",
     "mode": "FREEROAM",
     "slogan": "Azərbaycanın ilk və ən böyük Freeroam serveri",
     "description": "Real Bakı xəritəsi, Azərbaycan maşınları, Azərbaycan nömrələri və hər həftə yeni eventlər. 2023-cü ildən bəri sizinləyik!",
@@ -468,11 +468,11 @@
       {
         "id": "nve",
         "note": "Crack istifadə etmə — virus və FiveM ban riski yüksəkdir.",
-        "desc": "Tam rəsmi NVE qrafik modu. SP, FiveM, RageMP və Alt:V üçün.",
+        "desc": "Tam qrafik paketi. SP, FiveM, RageMP və Alt:V üçün.",
         "tag": "Qrafik",
         "category": "other",
         "price": 12,
-        "name": "NVE 2026 Original"
+        "name": "Qrafik Paketi"
       }
     ],
     "enabled": true,
@@ -493,7 +493,12 @@
       "startDate": "2026-12-01 00:00",
       "utcOffset": 4,
       "endDate": "2027-01-06 00:00",
-      "percent": 30
+      "percent": 30,
+      "banner": {
+        "show": true,
+        "image": "https://raw.githubusercontent.com/Raccky/fivemaze-launcher/main/banners/promo-yeni-il-2027.jpg",
+        "text": "Hər şeyə 30% endirim · Yeni il hədiyyəsi bütün oyunçulara!"
+      }
     }
   },
   "rules": {
@@ -800,7 +805,7 @@
     {
       "key": "F1",
       "title": "Menyu",
-      "text": "FIVEMAZE əsas menyusu"
+      "text": "FivemAze əsas menyusu"
     },
     {
       "key": "M",
@@ -1075,7 +1080,7 @@
       "body": "Özəl maşınlar, VIP/MVP paketləri və rütbələrdə 30% endirim — 5 yanvara qədər. Launcherdəki Mağaza bölməsindən bax."
     },
     {
-      "title": "FIVEMAZE Launcher çıxdı",
+      "title": "FivemAze Launcher çıxdı",
       "date": "2026-12-14",
       "tag": "Yenilik",
       "image": "img/shots/chill.jpg",
@@ -1083,7 +1088,7 @@
     }
   ],
   "video": {
-    "title": "FIVEMAZE — Bakı gecələri",
+    "title": "FivemAze — Bakı gecələri",
     "label": "Videoya bax",
     "channel": "https://www.youtube.com/@fivemaze"
   },
