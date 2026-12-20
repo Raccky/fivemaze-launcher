@@ -319,6 +319,19 @@
         "name": "YPX Pack"
       },
       {
+        "id": "aa",
+        "name": "AA Pack",
+        "tag": "Paket",
+        "category": "cars",
+        "price": 40,
+        "desc": "Üç özəl maşın bir paketdə.",
+        "includes": [
+          "Nissan Patrol",
+          "Toyota Camry",
+          "GMC Yukon"
+        ]
+      },
+      {
         "id": "rent_lada2107",
         "desc": "Həmişəlik almadan əvvəl icarəyə götür və yoxla.",
         "tag": "İcarə",
@@ -437,20 +450,17 @@
       },
       {
         "id": "customcar",
-        "note": "Hər bir maşın üçün ayrıca qiymət.",
-        "desc": "İstədiyin xüsusi avtomobili serverə əlavə etdir.",
+        "name": "Özəl maşın + nömrə",
         "tag": "Maşın",
         "category": "service",
-        "price": 20,
-        "name": "Öz maşınını əlavə etdir"
-      },
-      {
-        "id": "customplate",
-        "desc": "Maşının üçün özəl nömrə nişanı.",
-        "tag": "Nömrə",
-        "category": "service",
-        "price": 4.99,
-        "name": "Özəl avtomobil nömrəsi"
+        "desc": "İstədiyin maşını serverə əlavə edirik və ona özəl nömrə nişanı qoyuruq.",
+        "perks": [
+          "İstədiyin xüsusi maşın serverə əlavə olunur",
+          "Maşına özəl nömrə nişanı (məs. 10-AA-910)",
+          "Maşın yalnız sənin adına olur",
+          "Qiymət maşına görə dəyişir — ticket-də deyilir"
+        ],
+        "note": "Ticket-də maşının adını və ya linkini, istədiyin nömrəni yaz."
       },
       {
         "id": "gta5key",
@@ -485,7 +495,7 @@
       "clan",
       "ypx",
       "mlo",
-      "customplate"
+      "customcar"
     ],
     "sale": {
       "enabled": true,
